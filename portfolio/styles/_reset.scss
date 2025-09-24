@@ -1,0 +1,72 @@
+/* reset.css */
+
+/* Remove all margins, paddings, and borders */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Remove list styles on ul, ol, and li elements */
+ul,
+ol {
+  list-style: none;
+}
+
+/* Remove default styles for headings and paragraphs */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+/* Remove text decoration and color from links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remove all borders from images */
+img {
+  border: 0;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Set base font size and family */
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family: sans-serif;
+  background: white;
+  color: black;
+}
+
+/* Remove table border spacing */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Set default button styles */
+button,
+input,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+  border: none;
+  background: transparent;
+}
+
+/* Remove default focus outlines */
+:focus {
+  outline: none;
+}

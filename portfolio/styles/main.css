@@ -1,3 +1,75 @@
+/* reset.css */
+/* Remove all margins, paddings, and borders */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Remove list styles on ul, ol, and li elements */
+ul,
+ol {
+  list-style: none;
+}
+
+/* Remove default styles for headings and paragraphs */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+/* Remove text decoration and color from links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remove all borders from images */
+img {
+  border: 0;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Set base font size and family */
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family: sans-serif;
+  background: white;
+  color: black;
+}
+
+/* Remove table border spacing */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Set default button styles */
+button,
+input,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+  border: none;
+  background: transparent;
+}
+
+/* Remove default focus outlines */
+:focus {
+  outline: none;
+}
+
 @font-face {
   font-family: "Mulish";
   src: url(../assets/fonts/Mulish-Regular.woff2) format("woff2");
@@ -27,4 +99,68 @@
   src: url(../assets/fonts/Oswald-Light.woff2) format("woff2");
   font-weight: 300;
   font-style: normal;
+}
+:root {
+  --black: #222;
+  --white: #FFF;
+}
+
+.container {
+  max-width: 1440px;
+  width: 100%;
+  padding: 60px 20px;
+  margin: 0 auto;
+}
+
+.header {
+  background-color: var(--black);
+}
+.header__inner {
+  padding-top: 0;
+  padding-bottom: 0;
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__list {
+  display: flex;
+  gap: 40px;
+}
+.header__item {
+  color: var(--white);
+  font-family: Oswald;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+.header__burger-menu {
+  display: none;
+  width: 60px;
+  height: 60px;
+  flex-direction: column;
+  gap: 6px;
+  justify-content: center;
+  align-items: flex-end;
+}
+.header__burger-menu span {
+  height: 2px;
+  background-color: var(--white);
+}
+.header__burger-menu span:first-child {
+  width: 12px;
+}
+.header__burger-menu span:last-child {
+  width: 20px;
+}
+
+@media (max-width: 768px) {
+  .header__menu {
+    display: none;
+  }
+  .header__burger-menu {
+    display: flex;
+  }
 }/*# sourceMappingURL=main.css.map */
