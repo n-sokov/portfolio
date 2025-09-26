@@ -40,6 +40,13 @@
       display: flex;
     }
   }
+
+  .price {
+
+    &__cards {
+      gap: 20px;
+    }
+  }
 }
 
 @media (max-width: 767px) {

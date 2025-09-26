@@ -362,6 +362,11 @@ textarea {
   font-weight: 400;
   line-height: 24px;
 }
+.portfolio__slider {
+  margin-left: -20px;
+  margin-right: -20px;
+  overflow: hidden;
+}
 .portfolio__slider-inner {
   display: flex;
   justify-content: center;
@@ -436,6 +441,96 @@ textarea {
   height: 534px;
   margin-bottom: 120px;
 }
+.price__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.price__title, .price__card-title, .price__card-price, .price__card-btn {
+  font-family: Oswald;
+  font-style: normal;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+.price__title {
+  color: var(--black);
+  font-size: 32px;
+  line-height: 40px;
+}
+.price__description, .price__card-item, .price__card-text {
+  color: var(--black);
+  font-family: Mulish;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+}
+.price__description {
+  margin-top: -28px;
+}
+.price__cards {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.price__card {
+  width: 320px;
+  height: 500px;
+  padding: 24px;
+  border: 1px solid var(--black);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.price__card-top, .price__card-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.price__card-bottom {
+  align-items: center;
+}
+.price__card-title {
+  color: var(--black);
+  font-size: 20px;
+  line-height: 28px;
+}
+.price__card-list {
+  color: var(--black);
+  font-size: 16px;
+  line-height: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.price__card-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.price__card-item::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background-color: var(--black);
+}
+.price__card-text {
+  font-style: italic;
+  line-height: 20px;
+}
+.price__card-btn {
+  color: var(--white);
+  font-size: 16px;
+  line-height: 24px;
+  width: 232px;
+  height: 60px;
+  background-color: var(--black);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 @media (max-width: 1439px) {
   .hero__photo-left {
     display: none;
@@ -462,6 +557,9 @@ textarea {
   }
   .header__burger-menu {
     display: flex;
+  }
+  .price__cards {
+    gap: 20px;
   }
 }
 @media (max-width: 767px) {
