@@ -164,6 +164,7 @@ textarea {
   gap: 40px;
 }
 .hero__aside-info {
+  width: 40px;
   display: flex;
   justify-content: end;
   gap: 12px;
@@ -355,6 +356,7 @@ textarea {
 }
 .portfolio__description {
   margin-top: -28px;
+  max-width: 360px;
   color: var(--white);
   font-family: Mulish;
   font-size: 16px;
@@ -400,14 +402,12 @@ textarea {
 .portfolio__slide:nth-child(5) {
   width: 280px;
   height: 374px;
-  margin-top: 140px;
-  margin-bottom: 140px;
+  margin-top: 120px;
 }
 .portfolio__slide:nth-child(6) {
   width: 220px;
   height: 220px;
   margin-top: 217px;
-  margin-bottom: 217px;
 }
 .portfolio__slide:nth-child(7) {
   width: 280px;
@@ -441,6 +441,13 @@ textarea {
   height: 534px;
   margin-bottom: 120px;
 }
+.portfolio__slide-img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
 .price__inner {
   display: flex;
   flex-direction: column;
@@ -523,7 +530,7 @@ textarea {
   color: var(--white);
   font-size: 16px;
   line-height: 24px;
-  width: 232px;
+  width: 272px;
   height: 60px;
   background-color: var(--black);
   display: flex;
@@ -569,10 +576,8 @@ textarea {
   max-width: 680px;
   width: 100%;
 }
-.faq__accordion-item {
-  border-bottom: 1px solid var(--white);
-}
 .faq__accordion-question {
+  border-bottom: 1px solid var(--white);
   font-size: 20px;
   line-height: 28px;
   cursor: pointer;

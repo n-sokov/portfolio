@@ -50,11 +50,11 @@
   }
 
   &__accordion-item {
-    border-bottom: 1px solid var(--white);
     
   }
 
   &__accordion-question {
+    border-bottom: 1px solid var(--white);
     font-size: 20px;
     line-height: 28px;
     cursor: pointer;
