@@ -612,6 +612,92 @@ textarea {
   height: auto;
 }
 
+.footer__inner {
+  padding-top: 40px;
+  padding-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.footer__caption {
+  color: var(--black);
+  font-family: Oswald;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px;
+  text-transform: uppercase;
+  margin: 0 auto;
+}
+.footer__form {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+.footer__form-name, .footer__form-tel {
+  flex: 0 1 380px;
+  padding: 18px 12px;
+  border: 1px solid var(--black);
+}
+.footer__form-name::-moz-placeholder {
+  font-family: Oswald;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+.footer__form-name::placeholder, .footer__form-tel {
+  font-family: Oswald;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+.footer__form-name::-moz-placeholder {
+  color: #989898;
+}
+.footer__form-name::placeholder {
+  color: #989898;
+}
+.footer__form-tel {
+  color: var(--black);
+}
+.footer__form-btn {
+  flex: 0 0 200px;
+  width: 100%;
+  background-color: var(--black);
+  padding: 18px 20px;
+  color: var(--white);
+  font-family: Oswald;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.footer__contacts {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  background-color: var(--black);
+  padding: 20px;
+}
+.footer__list {
+  display: flex;
+  justify-content: center;
+}
+.footer__item {
+  padding: 18px 20px;
+  color: var(--white);
+  font-family: Oswald;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  text-transform: uppercase;
+}
 @media (max-width: 1439px) {
   .hero__photo-left {
     display: none;
@@ -686,6 +772,21 @@ textarea {
   }
   .hero__photo-wrapper {
     gap: 60px;
+  }
+  .footer__form {
+    flex-wrap: wrap;
+  }
+  .footer__form-name, .footer__form-tel {
+    flex: 1 1 100%;
+  }
+  .footer__form-btn {
+    flex: 1 1 100%;
+  }
+}
+@media (max-width: 580px) {
+  .footer__list {
+    flex-direction: column;
+    align-items: center;
   }
 }
 @media (max-width: 520px) {
