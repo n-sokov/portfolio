@@ -47,6 +47,17 @@
       gap: 20px;
     }
   }
+
+  .faq {
+
+    &__inner {
+      flex-direction: column;
+    }
+
+    &__right {
+      max-width: 728px;
+    }
+  }
 }
 
 @media (max-width: 767px) {
