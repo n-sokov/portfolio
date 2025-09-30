@@ -28,11 +28,12 @@
   &__form-name,
   &__form-tel {
     flex: 0 1 380px;
-    padding: 18px 12px;
+    padding: 17px 12px;
     border: 1px solid var(--black);
   }
 
   &__form-name::placeholder,
+  &__form-name,
   &__form-tel {
     font-family: Oswald;
     font-size: 16px;

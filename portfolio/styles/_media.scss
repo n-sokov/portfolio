@@ -143,6 +143,22 @@
 
 @media (max-width: 520px) {
 
+  .hero {
+
+    &__main-title {
+      text-align: start;
+    }
+
+    &__main-body {
+      align-items: start;
+    }
+
+    &__photo-right {
+      max-width: 220px;
+      max-height: 294px;
+    }
+  }
+
   .about {
   
     &__block {

@@ -484,7 +484,7 @@ textarea {
 .price__card {
   width: 320px;
   height: 500px;
-  padding: 24px;
+  padding: 23px;
   border: 1px solid var(--black);
   display: flex;
   flex-direction: column;
@@ -494,9 +494,6 @@ textarea {
   display: flex;
   flex-direction: column;
   gap: 12px;
-}
-.price__card-bottom {
-  align-items: center;
 }
 .price__card-title {
   color: var(--black);
@@ -576,13 +573,15 @@ textarea {
   max-width: 680px;
   width: 100%;
 }
-.faq__accordion-question {
+.faq__accordion-item {
   border-bottom: 1px solid var(--white);
+}
+.faq__accordion-question {
   font-size: 20px;
   line-height: 28px;
   cursor: pointer;
   transition: color 0.5s;
-  padding: 18px 0;
+  padding: 18px 0 17px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -641,7 +640,7 @@ textarea {
 }
 .footer__form-name, .footer__form-tel {
   flex: 0 1 380px;
-  padding: 18px 12px;
+  padding: 17px 12px;
   border: 1px solid var(--black);
 }
 .footer__form-name::-moz-placeholder {
@@ -652,7 +651,7 @@ textarea {
   line-height: 24px;
   text-transform: uppercase;
 }
-.footer__form-name::placeholder, .footer__form-tel {
+.footer__form-name::placeholder, .footer__form-name, .footer__form-tel {
   font-family: Oswald;
   font-size: 16px;
   font-style: normal;
@@ -795,6 +794,16 @@ textarea {
   }
 }
 @media (max-width: 520px) {
+  .hero__main-title {
+    text-align: start;
+  }
+  .hero__main-body {
+    align-items: start;
+  }
+  .hero__photo-right {
+    max-width: 220px;
+    max-height: 294px;
+  }
   .about__block {
     max-width: 340px;
     width: 100%;
