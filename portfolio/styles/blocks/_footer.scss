@@ -30,6 +30,7 @@
     flex: 0 1 380px;
     padding: 17px 12px;
     border: 1px solid var(--black);
+    transition: .5s;
   }
 
   &__form-name::placeholder,
@@ -64,6 +65,7 @@
     line-height: 24px;
     text-transform: uppercase;
     cursor: pointer;
+    transition: .5s;
   }
 
   &__contacts {
@@ -80,7 +82,8 @@
 
   &__item {
     padding: 18px 20px;
-    color: var(--white);font-family: Oswald;
+    color: var(--white);
+    font-family: Oswald;
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -89,6 +92,6 @@
   }
 
   &__link {
-
+    transition: .5s;
   }
 }

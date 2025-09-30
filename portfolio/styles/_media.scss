@@ -1,3 +1,74 @@
+@media (hover: hover) and (pointer: fine) {
+
+  /* ------------- Header ------------- */
+
+  .header {
+    &__item:hover {
+      color: var(--red);
+    }
+  }
+
+  /* ------------- Hero ------------- */
+
+  .hero {
+    &__scroll-btn:hover {
+      color: var(--red);
+    }
+  }
+
+  /* ------------- Price ------------- */
+
+  .price {
+    &__card:hover {
+      border-color: var(--red);
+    }
+
+    &__card:hover &__card-btn {
+      background-color: var(--red);
+      color: var(--black);
+    }
+  }
+
+  /* ------------- FAQ ------------- */
+
+  .faq {
+    &__accordion-question:hover {
+      color: var(--red);
+
+      &::after {
+        background-image: url("../assets/svg/plusRed.svg");
+      }
+    }
+
+    &__accordion-item[open] {
+      .faq__accordion-question:hover {
+        &::after {
+          background-image: url("../assets/svg/minusRed.svg");
+        }
+      }
+    }
+  }
+
+  /* ------------- Footer ------------- */
+
+  .footer {
+    &__form-btn:hover {
+      background-color: var(--red);
+      color: var(--black);
+    }
+
+    &__form-name:hover,
+    &__form-tel:hover {
+      border-color: var(--red);
+    }
+
+    &__link:hover {
+      color: var(--red);
+    }
+  }
+}
+
+
 @media (max-width: 1439px) {
   .hero {
 

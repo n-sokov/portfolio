@@ -103,6 +103,11 @@ textarea {
 :root {
   --black: #222;
   --white: #FFF;
+  --red: #FF3C3C;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 .container {
@@ -135,6 +140,7 @@ textarea {
   font-weight: 400;
   line-height: 24px;
   text-transform: uppercase;
+  transition: 0.5s;
 }
 .header__burger-menu {
   display: none;
@@ -255,11 +261,13 @@ textarea {
   text-transform: uppercase;
 }
 .hero__scroll-btn {
+  max-width: 119px;
   color: var(--white);
   display: flex;
   gap: 8px;
   align-items: center;
   cursor: pointer;
+  transition: 0.5s;
 }
 .hero__photos {
   display: flex;
@@ -489,6 +497,8 @@ textarea {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  transition: 0.5s;
+  cursor: pointer;
 }
 .price__card-top, .price__card-bottom {
   display: flex;
@@ -533,6 +543,8 @@ textarea {
   display: flex;
   justify-content: center;
   align-items: center;
+  cursor: pointer;
+  transition: 0.5s;
 }
 
 .faq {
@@ -642,6 +654,7 @@ textarea {
   flex: 0 1 380px;
   padding: 17px 12px;
   border: 1px solid var(--black);
+  transition: 0.5s;
 }
 .footer__form-name::-moz-placeholder {
   font-family: Oswald;
@@ -681,6 +694,7 @@ textarea {
   line-height: 24px;
   text-transform: uppercase;
   cursor: pointer;
+  transition: 0.5s;
 }
 .footer__contacts {
   width: 100vw;
@@ -701,6 +715,49 @@ textarea {
   font-weight: 400;
   line-height: 24px;
   text-transform: uppercase;
+}
+.footer__link {
+  transition: 0.5s;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  /* ------------- Header ------------- */
+  .header__item:hover {
+    color: var(--red);
+  }
+  /* ------------- Hero ------------- */
+  .hero__scroll-btn:hover {
+    color: var(--red);
+  }
+  /* ------------- Price ------------- */
+  .price__card:hover {
+    border-color: var(--red);
+  }
+  .price__card:hover .price__card-btn {
+    background-color: var(--red);
+    color: var(--black);
+  }
+  /* ------------- FAQ ------------- */
+  .faq__accordion-question:hover {
+    color: var(--red);
+  }
+  .faq__accordion-question:hover::after {
+    background-image: url("../assets/svg/plusRed.svg");
+  }
+  .faq__accordion-item[open] .faq__accordion-question:hover::after {
+    background-image: url("../assets/svg/minusRed.svg");
+  }
+  /* ------------- Footer ------------- */
+  .footer__form-btn:hover {
+    background-color: var(--red);
+    color: var(--black);
+  }
+  .footer__form-name:hover, .footer__form-tel:hover {
+    border-color: var(--red);
+  }
+  .footer__link:hover {
+    color: var(--red);
+  }
 }
 @media (max-width: 1439px) {
   .hero__photo-left {

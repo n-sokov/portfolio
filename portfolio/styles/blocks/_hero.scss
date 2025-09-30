@@ -113,11 +113,13 @@
   }
 
   &__scroll-btn {
+    max-width: 119px;
     color: var(--white);
     display: flex;
     gap: 8px;
     align-items: center;
     cursor: pointer;
+    transition: .5s;
   }
 
   &__photos {
