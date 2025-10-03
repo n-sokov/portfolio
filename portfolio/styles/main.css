@@ -780,11 +780,47 @@ html {
   }
 }
 @media (max-width: 768px) {
+  body.lock {
+    overflow: hidden;
+  }
   .header__menu {
-    display: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 60px;
+    right: -100%;
+    width: 100%;
+    height: 100vh;
+    background-color: var(--black);
+    transition: 0.5s;
+    z-index: 1;
+  }
+  .header__list {
+    flex-direction: column;
+    text-align: center;
+  }
+  .header__menu.active {
+    right: 0;
   }
   .header__burger-menu {
     display: flex;
+    position: relative;
+  }
+  .header__burger-menu span {
+    transition: 0.5s;
+  }
+  .header__burger-menu.active span {
+    position: absolute;
+  }
+  .header__burger-menu.active span:first-child {
+    top: 29px;
+    width: 20px;
+    transform: rotate(45deg);
+  }
+  .header__burger-menu.active span:last-child {
+    bottom: 29px;
+    transform: rotate(-45deg);
   }
   .price__cards {
     gap: 20px;
