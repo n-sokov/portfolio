@@ -742,9 +742,11 @@ html {
     color: var(--red);
   }
   .faq__accordion-question:hover::after {
+    transform: rotate(90deg);
     background-image: url("../assets/svg/plusRed.svg");
   }
   .faq__accordion-item[open] .faq__accordion-question:hover::after {
+    transform: none;
     background-image: url("../assets/svg/minusRed.svg");
   }
   /* ------------- Footer ------------- */
