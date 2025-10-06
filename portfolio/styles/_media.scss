@@ -68,6 +68,24 @@
       color: var(--red);
     }
   }
+
+  /* ------------- Modal ------------- */
+
+  .modal {
+    &__form-btn:hover {
+      background-color: var(--red);
+      color: var(--black);
+    }
+
+    &__form-name:hover,
+    &__form-tel:hover {
+      border-color: var(--red);
+    }
+
+    &__link:hover {
+      color: var(--red);
+    }
+  }
 }
 
 
@@ -104,10 +122,6 @@
 }
 
 @media (max-width: 768px) {
-
-  body.lock {
-    overflow: hidden;
-  }
 
   .header {
     &__menu {

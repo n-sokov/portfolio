@@ -1,0 +1,122 @@
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+  padding-left: 20px;
+  padding-right: 20px;
+
+  &__content {
+    background-color: var(--white);
+    padding: 60px;
+    max-width: 500px;
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__closeBtn {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+  }
+
+  &__closeBtn::before,
+  &__closeBtn::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    height: 1px;
+    width: 14px;
+    background-color: var(--black);
+    // transform-origin: center;
+  }
+
+  &__closeBtn::before {
+    transform: translate(-50%, -50%) rotate(45deg);
+  }
+
+  &__closeBtn::after {
+    transform: translate(-50%, -50%) rotate(-45deg);
+  }
+
+  &__title {
+    color: var(--black);
+    font-family: Oswald;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+    text-transform: uppercase;
+    text-align: center;
+  }
+
+  &__form {
+    max-width: 380px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  &__form-name,
+  &__form-tel {
+    
+    padding: 17px 12px;
+    border: 1px solid var(--black);
+    transition: .5s;
+  }
+
+  &__form-name::placeholder,
+  &__form-name,
+  &__form-tel {
+    font-family: Oswald;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+    text-transform: uppercase;
+  }
+
+  &__form-name::placeholder {
+    color: #989898;
+  }
+
+  &__form-tel {
+    color: var(--black);
+  }
+
+  &__form-btn {
+    max-width: 380px;
+    width: 100%;
+    background-color: var(--black);
+    padding: 18px 20px;
+    color: var(--white);
+    font-family: Oswald;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: .5s;
+  }
+}
+
+.modal.active {
+  display: flex;
+}
