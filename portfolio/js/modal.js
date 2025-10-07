@@ -3,6 +3,11 @@ const modal = document.querySelector(".modal");
 const modalCLoseBtn = document.querySelector(".modal__closeBtn");
 const bodyModal = document.querySelector("body");
 
+const closeModal = () => {
+  modal.classList.remove("active");
+  bodyModal.classList.remove("lock");
+};
+
 cardBtns.forEach(btn => {
   btn.addEventListener("click", () => {
     modal.classList.add("active");
@@ -19,8 +24,3 @@ modal.addEventListener("click", (e) => {
 modalCLoseBtn.addEventListener("click", () => {
   closeModal();
 });
-
-const closeModal = () => {
-  modal.classList.remove("active");
-  bodyModal.classList.remove("lock");
-};

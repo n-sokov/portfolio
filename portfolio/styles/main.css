@@ -380,11 +380,27 @@ body.lock {
   margin-left: -20px;
   margin-right: -20px;
   overflow: hidden;
+  position: relative;
+}
+.portfolio__slider-left, .portfolio__slider-right {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 30%;
+  z-index: 10;
+  cursor: pointer;
+}
+.portfolio__slider-left {
+  left: 0;
+}
+.portfolio__slider-right {
+  right: 0;
 }
 .portfolio__slider-inner {
+  width: 100%;
   display: flex;
-  justify-content: center;
   gap: 20px;
+  transition: 0.1s linear;
 }
 .portfolio__slide {
   flex-shrink: 0;
@@ -951,6 +967,9 @@ body.lock {
     bottom: 29px;
     transform: rotate(-45deg);
   }
+  .portfolio__slider-left, .portfolio__slider-right {
+    display: none;
+  }
   .price__cards {
     gap: 20px;
   }
@@ -1033,5 +1052,10 @@ body.lock {
   .about__photo-wrapper {
     width: 340px;
     height: 340px;
+  }
+}
+@media (max-width: 420px) {
+  .modal__content {
+    padding: 60px 20px;
   }
 }/*# sourceMappingURL=main.css.map */

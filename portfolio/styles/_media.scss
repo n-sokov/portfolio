@@ -175,6 +175,18 @@
 
   }
 
+  .portfolio {
+
+    &__slider-left,
+    &__slider-right {
+      display: none;
+    }
+
+    &__slider-inner {
+      
+    }
+  }
+
   .price {
 
     &__cards {
@@ -303,6 +315,15 @@
     &__photo-wrapper {
       width: 340px;
       height: 340px;
+    }
+  }
+}
+
+@media (max-width: 420px) {
+
+  .modal {
+    &__content {
+      padding: 60px 20px;
     }
   }
 }
