@@ -47,10 +47,10 @@ slider.addEventListener("touchend", () => {
 
 // Resize
 
-// window.addEventListener("resize", () => {
-//   translateX = -(1940 - Math.min(window.innerWidth, 1440) / 2);
-//   sliderInner.style.translate = `${translateX}px`;
-// })
+window.addEventListener("resize", () => {
+  translateX = -(1940 - Math.min(window.innerWidth, 1440) / 2);
+  sliderInner.style.translate = `${translateX}px`;
+})
 
 // Desktop
 
